@@ -302,6 +302,9 @@ c --- BPRA SS304 end-cap, Inconel grid (u=338) ---
 8111  10  -8.19    508 -211 538 -528    u=338 imp:n=1  $ Inconel E strip
 8112  10  -8.19    212 -518 538 -528    u=338 imp:n=1  $ Inconel W strip
 8113   4  -0.740   505 211:-212:213:-214  u=338 imp:n=1  $ water outside pin cell
+c =============================================================================
+c  NEW RCCA PIN CELL UNIVERSES
+c =============================================================================
 c --- BPRA plenum pincell, no grid (u=362) ---
 c   Air void + SS304 inner clad + He (plenum) + SS304 outer clad inside GT
 8200   9  -0.000616  -551              u=362 imp:n=1  $ Air void
