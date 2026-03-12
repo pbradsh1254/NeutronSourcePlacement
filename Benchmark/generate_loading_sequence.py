@@ -19,7 +19,7 @@ Loading Sequence (south side, near SRD 9902):
   Case 9: Assembly loaded at H13
   Case 10: Assembly Loaded at J13
 
-Source: 1 microgram Cf-252 (~2.30e6 n/s) at fuel midplane (z=219.628 cm)
+Source: 1 microgram Cf-252 (~2.30e9 n/s) at fuel midplane (z=219.628 cm)
         in guide tube pin(11,8) of the SSA-bearing assembly (closest empty
         GT to south SRD that is not occupied by a BPRA).
 
@@ -67,8 +67,8 @@ STRUCTURAL_LATTICES = {'270', '280', '282'}
 
 # Cf-252 source: 1 microgram
 # SF rate: 6.13e5 fissions/s, nu_bar=3.757 -> ~2.30e6 n/s
-CF252_NEUTRON_RATE = 2.3038e6  # n/s per microgram
-CF252_MASS_UG = 1.0
+CF252_NEUTRON_RATE = 2.3038e9  # n/s per milligram
+CF252_MASS_MG = 1.0
 
 # Source pin location within assembly: pin(11,8) in 17x17
 # This is the empty guide tube closest to the south SRD
@@ -863,7 +863,7 @@ def generate_loading_inputs(fullcore_path, outdir='.'):
 
     print(f"\n{'='*60}")
     print(f"Generated {len(cases)} input files in {outdir}/")
-    print(f"\nCf-252 source: {CF252_MASS_UG} ug -> {CF252_NEUTRON_RATE:.4e} n/s")
+    print(f"\nCf-252 source: {CF252_MASS_MG} mg -> {CF252_NEUTRON_RATE:.4e} n/s")
     print(f"Post-processing: multiply F4 thermal flux by source strength")
     print(f"  and 0.7 cps/nv to get absolute count rate.")
     print(f"  cps = F4_thermal * {CF252_NEUTRON_RATE:.4e} * 0.7")
