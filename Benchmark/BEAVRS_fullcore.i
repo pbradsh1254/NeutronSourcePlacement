@@ -7349,10 +7349,10 @@ sdef erg=d1 pos=d2 axs=0 0 1 ext=d3 rad=d4
 sp1  -3  1.025  2.926   $ Watt fission spectrum (Cf-252)
 si2  L   0.0  107.518  0.0    0.0  -107.518  0.0
 sp2      0.5              0.5
-si3      175.0  265.0   $ axial extent over active fuel region near SRDs
-sp3      0  1           $ uniform axial sampling
-si4      0.0  0.5       $ small radial spread within source pin
-sp4     -21  1          $ r*dr uniform disk sampling
+c si3      175.0  265.0   $ axial extent over active fuel region near SRDs
+c sp3      0  1           $ uniform axial sampling
+c si4      0.0  0.5       $ small radial spread within source pin
+c sp4     -21  1          $ r*dr uniform disk sampling
 c
 c --- SRD Tallies ---
 c   F4 = track-length flux estimate in detector void cells
@@ -7394,4 +7394,5 @@ CTME 120               $ wall-clock cutoff: 120 minutes
 c
 c --- Output ---
 print
+
 dbcn 17j 1
