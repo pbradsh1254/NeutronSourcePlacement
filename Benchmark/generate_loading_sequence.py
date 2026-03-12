@@ -17,8 +17,7 @@ Loading Sequence (south side, near SRD 9902):
   Case 7: SSA moved from K15 to J14 (its design location)
   Case 8: Assembly loaded at G13
   Case 9: Assembly loaded at H13
-  (Note: J13 would be case 10 but user requested 9 cases;
-   the SSA move in case 7 replaces one load step)
+  Case 10: Assembly Loaded at J13
 
 Source: 1 microgram Cf-252 (~2.30e6 n/s) at fuel midplane (z=219.628 cm)
         in guide tube pin(11,8) of the SSA-bearing assembly (closest empty
