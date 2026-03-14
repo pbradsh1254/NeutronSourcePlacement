@@ -1,0 +1,39 @@
+BEAVRS Loading Strategy - Summary & Recommendation
+Generated: 2026-03-14 14:00:07
+====================================================================================================
+
+Primary FOM: Tally 14 total (U-235 fission rate = full-spectrum fission chamber response)
+  This accounts for both thermal and fast contributions weighted by sigma_f(E).
+  Tally 4 thermal (old FOM) shown for reference.
+
+Selection criterion:
+  For each strategy, find the case with the lowest T14 fission rate (bottleneck step).
+  The best strategy is the one whose bottleneck fission rate is highest
+  (i.e. highest minimum = best worst-case detector signal).
+
+Rank  Strat  Min T14 FisRate     Err  Bottleneck     T14 F/S        T4 Therm  # Src  Bottleneck Description
+----------------------------------------------------------------------------------------------------
+   1      1      1.1659E-06  0.0478      Case 7      6.6810      2.6765E-09      2  Move PS K15 -> J14 (K15 now water)
+   2      2      1.1576E-06  0.0488      Case 7      7.2348      2.7117E-09      1  Move PS K15 -> J14 (K15 now water)
+   3      5      9.3147E-07  0.0441     Case 10      7.3491      2.1252E-09      3  Add J13
+   4      3      7.2777E-07  0.0471      Case 9      7.2504      1.6899E-09      2  PS at H13
+   5      4      2.7206E-07  0.0496      Case 9      8.8863      6.3782E-10      1  Move PS K15 -> H13 (K15 now water)
+
+====================================================================================================
+RECOMMENDATION
+====================================================================================================
+
+  >>> Best strategy: Strategy 1 <<<
+
+  Highest minimum T14 fission rate: 1.1659E-06 (+/- 0.0478) at Case 7
+  Bottleneck step: Move PS K15 -> J14 (K15 now water)
+  Number of sources at final loading: 2
+  Average T14 F/S ratio: 6.6810
+  Corresponding T4 thermal flux at bottleneck: 2.6765E-09
+
+  All strategies ranked by bottleneck T14 fission rate (best to worst):
+    1. Strategy 1: min T14 = 1.1659E-06 at Case 7 (Move PS K15 -> J14 (K15 now water))
+    2. Strategy 2: min T14 = 1.1576E-06 at Case 7 (Move PS K15 -> J14 (K15 now water))
+    3. Strategy 5: min T14 = 9.3147E-07 at Case 10 (Add J13)
+    4. Strategy 3: min T14 = 7.2777E-07 at Case 9 (PS at H13)
+    5. Strategy 4: min T14 = 2.7206E-07 at Case 9 (Move PS K15 -> H13 (K15 now water))
