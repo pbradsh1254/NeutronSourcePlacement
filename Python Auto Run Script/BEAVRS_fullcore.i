@@ -7405,15 +7405,15 @@ E24    1.0e-11 1.0e-9  1.0e-8  2.53e-8  5.0e-8  1.0e-7
 c
 c --- Weight window generation for variance reduction ---
 c   Target tally 4 (flux in SRDs), optimize toward detectors
-WWG  4  0  0.5  0
-Mesh GEOM=XYZ  ORIGIN= -360 -360 0 &
-   IMESH= -50  0  50  360 &
-   IINTS=   2  3   2    2 &
-   JMESH= -355 -260 -230 -190 -150 0  360 &
-   JINTS=    1    5    5    5   3  2    1 &
-   KMESH= 130  175  220  265  330  460 &
-   KINTS=   1    3    3    3    3    1 &
-   REF= 0.0  -245.65  219.628
+c WWG  4  0  0.5  0
+c Mesh GEOM=XYZ  ORIGIN= -360 -360 0 &
+c    IMESH= -50  0  50  360 &
+c    IINTS=   2  3   2    2 &
+c    JMESH= -355 -260 -230 -190 -150 0  360 &
+c    JINTS=    1    5    5    5   3  2    1 &
+c    KMESH= 130  175  220  265  330  460 &
+c    KINTS=   1    3    3    3    3    1 &
+c    REF= 0.0  -245.65  219.628
 c
 c --- Thermal scattering treatment ---
 mt4  lwtr.20t
